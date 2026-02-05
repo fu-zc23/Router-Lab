@@ -1,2 +1,2 @@
 # Router-Lab
-THU Network Principles (2025 Fall): A RIPng router.
+清华大学计算机网络原理（2025年秋季学期）课程实验，一个支持 RIPng 协议的路由器。
